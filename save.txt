@@ -1,0 +1,21 @@
+# 0 ; a ; 1 ; file1.txt ; 1 #
+# 0 ; and ; 1 ; file1.txt ; 1 #
+# 0 ; algorithms. ; 2 ; file2.txt ; 1 ; file1.txt ; 1 #
+# 1 ; build ; 1 ; file2.txt ; 1 #
+# 2 ; c ; 3 ; file3.txt ; 1 ; file2.txt ; 1 ; file1.txt ; 2 #
+# 3 ; data ; 3 ; file3.txt ; 1 ; file2.txt ; 1 ; file1.txt ; 1 #
+# 4 ; efficient ; 1 ; file2.txt ; 1 #
+# 4 ; embedded ; 2 ; file3.txt ; 1 ; file2.txt ; 1 #
+# 7 ; help ; 1 ; file2.txt ; 1 #
+# 8 ; is ; 2 ; file2.txt ; 1 ; file1.txt ; 1 #
+# 8 ; in ; 1 ; file2.txt ; 1 #
+# 11 ; language. ; 1 ; file1.txt ; 1 #
+# 11 ; language ; 1 ; file2.txt ; 1 #
+# 15 ; powerful ; 1 ; file1.txt ; 1 #
+# 15 ; programming ; 2 ; file3.txt ; 1 ; file1.txt ; 1 #
+# 18 ; supports ; 1 ; file1.txt ; 1 #
+# 18 ; structures ; 3 ; file3.txt ; 1 ; file2.txt ; 1 ; file1.txt ; 1 #
+# 18 ; systems. ; 1 ; file2.txt ; 1 #
+# 18 ; systems ; 1 ; file3.txt ; 1 #
+# 20 ; used ; 1 ; file2.txt ; 1 #
+# 26 ; @!! ; 1 ; file4.txt ; 1 #

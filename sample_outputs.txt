@@ -1,0 +1,33 @@
+SAMPLE 1 – BUILD AND SEARCH
+$ make
+$ ./inverted_search sample_files/file1.txt sample_files/file2.txt sample_files/file3.txt
+Enter choice: 1
+Indexed: sample_files/file1.txt
+Indexed: sample_files/file2.txt
+Indexed: sample_files/file3.txt
+Successfully indexed 3 file(s).
+Enter choice: 3
+Enter word to search: c
+Word: c
+Files found: 2
+File name                      Word count
+sample_files/file2.txt         1
+sample_files/file1.txt         2
+
+SAMPLE 2 – SEARCH A WORD
+Enter choice: 3
+Enter word to search: algorithms
+Word: algorithms
+Files found: 2
+File name                      Word count
+sample_files/file2.txt         1
+sample_files/file1.txt         1
+
+SAMPLE 3 – SAVE
+Enter choice: 4
+Backup file name (enter - for inverted_index.db): -
+Database saved to 'inverted_index.db'.
+
+SAMPLE 4 – EXIT
+Enter choice: 6
+Exiting inverted search.
